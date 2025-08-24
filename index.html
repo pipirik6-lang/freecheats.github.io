@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Игровой каталог</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f3f3f3;
+    }
+    header {
+      background: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    .card img {
+      max-width: 100%;
+      border-radius: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      background: #0078ff;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+    .btn:hover {
+      background: #005fcc;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Игровой каталог 🎮</h1>
+    <p>Моды, гайды и полезные программы</p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>Minecraft Optifine</h2>
+      <img src="https://i.imgur.com/8Km9tLL.png" alt="Optifine">
+      <p>Мод для улучшения графики и FPS в Minecraft.</p>
+      <a class="btn" href="https://optifine.net/downloads" target="_blank">Скачать</a>
+    </div>
+
+    <div class="card">
+      <h2>Discord</h2>
+      <img src="https://i.imgur.com/7kceT4Q.png" alt="Discord">
+      <p>Программа для общения с друзьями и игровыми сообществами.</p>
+      <a class="btn" href="https://discord.com/download" target="_blank">Скачать</a>
+    </div>
+
+    <div class="card">
+      <h2>OBS Studio</h2>
+      <img src="https://i.imgur.com/p6wJ9QC.png" alt="OBS Studio">
+      <p>Программа для записи и стриминга игр.</p>
+      <a class="btn" href="https://obsproject.com/download" target="_blank">Скачать</a>
+    </div>
+
+  </div>
+
+</body>
+</html>
